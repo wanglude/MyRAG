@@ -1,0 +1,33 @@
+# ===== 密钥 / 环境变量（含真实 API Key，严禁上传）=====
+.env
+.env.*
+!.env.example
+
+# ===== 本地大模型（4.3GB，单文件超 GitHub 100MB 限制）=====
+model/
+
+# ===== Python 缓存与虚拟环境 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== IDE / 编辑器 =====
+.vscode/
+.idea/
+
+# ===== 日志 =====
+logs/
+*.log
+
+# ===== 系统/杂项/误生成的空文件 =====
+.DS_Store
+Thumbs.db
+/1.3.3
+
+# ====产出文件
+output/
+# =====测试文件
+*.ipynb
